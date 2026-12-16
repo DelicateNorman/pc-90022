@@ -1,0 +1,32 @@
+$ python3 -B currents.py
+1 2 1 old, new, cost squared: 1.0 1.0 0.0
+1 3 6 old, new, cost squared: 0.7472351414070912 0.7323401154261958 0.0030719177454301204
+1 4 27 old, new, cost squared: 0.5319199037956562 0.5235402780646257 0.009034500258854902
+2 2 1 old, new, cost squared: 1.0 1.0 0.0
+2 3 6 old, new, cost squared: 0.7472351414070912 0.7108762633192803 0.0052342716661704525
+2 4 27 old, new, cost squared: 0.5319199037956562 0.5112931220618139 0.013253203652584354
+missing bond: zero vs 1/2
+
+$ python3 -B pauli.py
+two neutral-sector vs full-space checks
+b W and n=5 M=7 cost^2 range 1 0.5 0.0 0.0
+b W and n=5 M=7 cost^2 range 1 0.625 1.528252672386549e-05 0.0008241432865251597
+b W and n=5 M=7 cost^2 range 1 2.0 0.0010738537612767693 0.10024770754116773
+b W and n=5 M=7 cost^2 range 1 5.0 0.0010882272083537424 1.4449319326826509
+b W and n=5 M=7 cost^2 range 2 0.5 0.0 0.0
+b W and n=5 M=7 cost^2 range 2 0.625 0.00018915369326884813 0.0020043529221834434
+b W and n=5 M=7 cost^2 range 2 2.0 0.0063185950846285635 35.86065596685591
+b W and n=5 M=7 cost^2 range 2 5.0 0.001260206399550817 16349935.858216241
+golden tests 96
+
+$ python3 -B toeplitz.py
+0 zeroth and improved memory ceilings 0.5853096486728182 0.5853096486728182
+0.5 zeroth and improved memory ceilings 0.6582153415500127 0.6553529948613331
+1 zeroth and improved memory ceilings 0.7690668384813943 0.7569973836084108
+2 zeroth and improved memory ceilings 0.8962243829419517 0.8811705736712571
+5 zeroth and improved memory ceilings 0.9783417762335336 0.9734441979238179
+10 zeroth and improved memory ceilings 0.9943337539161332 0.9929531211181097
+24 Gram tests, 12 integrals, 6 finite sections passed
+
+$ python3 -B controls.py
+leakage Gram 120 columns; four incorrect variants rejected
